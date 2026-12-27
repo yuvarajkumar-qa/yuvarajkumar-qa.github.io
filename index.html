@@ -139,12 +139,12 @@
     .navbar__left {
       display: flex;
       align-items: center;
-      gap: clamp(1.25rem, 3vw, 2.75rem);
+      gap: clamp(1rem, 2.2vw, 2rem);
       width: 100%;
       justify-content: space-between;
     }
 
-    @media (min-width: 821px) {
+    @media (min-width: 961px) {
       .navbar__left {
         justify-content: flex-start;
       }
@@ -159,17 +159,18 @@
       display: inline-flex;
       align-items: center;
       user-select: none;
+      white-space: nowrap;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 1.35rem;
+      gap: 1.15rem;
       list-style: none;
     }
 
     .nav-links a {
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       font-weight: 500;
       color: var(--text-secondary);
       transition: color 0.2s ease;
@@ -191,7 +192,7 @@
       background: rgba(255, 255, 255, 0.08);
     }
 
-    @media (max-width: 820px) {
+    @media (max-width: 960px) {
       .nav-links {
         display: none;
         position: fixed;
@@ -249,7 +250,6 @@
       transition: transform 1.2s var(--ease-smooth), opacity 0.6s ease;
     }
 
-    /* Combined hero vignette overlay */
     .hero__vignette {
       position: absolute;
       inset: 0;
@@ -719,7 +719,7 @@
     }
 
     /* =========================================================================
-       6. TOP 10 TOOLKIT & CONTINUOUS LEARNING
+       6. TOOLS & CREDENTIALS
        ========================================================================= */
     .top10-card {
       flex: 0 0 clamp(215px, 21vw, 260px);
@@ -1163,10 +1163,11 @@
       <nav aria-label="Primary Navigation">
         <ul id="navLinks" class="nav-links">
           <li><a href="#home">Home</a></li>
-          <li><a href="#row-value">Capabilities</a></li>
+          <li><a href="#row-value">What I Bring</a></li>
           <li><a href="#row-workflow">How I Work</a></li>
-          <li><a href="#row-top10">Toolkit</a></li>
-          <li><a href="#row-experience">Experience</a></li>
+          <li><a href="#row-experience">Where I&rsquo;ve Worked</a></li>
+          <li><a href="#row-craft">Projects &amp; Proof</a></li>
+          <li><a href="#row-top10">Tools &amp; Credentials</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -1230,20 +1231,20 @@
     </section>
 
     <!-- =====================================================================
-         3. RESUME-GROUNDED PORTFOLIO SECTIONS
+         3. RESUME-GROUNDED PORTFOLIO SECTIONS (REORDERED W'S PATTERN)
          ===================================================================== -->
     <div class="catalog">
 
-      <!-- SECTION 1: WHAT I BRING TO THE TABLE -->
+      <!-- SECTION 1: WHAT I BRING -->
       <section id="row-value" class="row-section" aria-labelledby="title-value">
         <div class="row-section__header">
-          <h2 id="title-value" class="row-section__title">What I Bring to the Table</h2>
+          <h2 id="title-value" class="row-section__title">What I Bring</h2>
           <span class="row-section__sub">End-to-End Automation, Shift-Left QA, API/SQL, Performance &amp; CI/CD Gates</span>
         </div>
         <div class="carousel-wrapper">
-          <button type="button" class="carousel-btn carousel-btn--prev" data-target="track-value" aria-label="Scroll What I Bring to the Table left">&lsaquo;</button>
-          <div id="track-value" class="carousel-track" role="region" aria-label="What I Bring to the Table"></div>
-          <button type="button" class="carousel-btn carousel-btn--next" data-target="track-value" aria-label="Scroll What I Bring to the Table right">&rsaquo;</button>
+          <button type="button" class="carousel-btn carousel-btn--prev" data-target="track-value" aria-label="Scroll What I Bring left">&lsaquo;</button>
+          <div id="track-value" class="carousel-track" role="region" aria-label="What I Bring"></div>
+          <button type="button" class="carousel-btn carousel-btn--next" data-target="track-value" aria-label="Scroll What I Bring right">&rsaquo;</button>
         </div>
       </section>
 
@@ -1256,27 +1257,7 @@
         <div id="grid-workflow" class="workflow-grid" role="region" aria-label="4-Step QA Workflow"></div>
       </section>
 
-      <!-- SECTION 3: TOP 10 TOOLKIT & CONTINUOUS LEARNING -->
-      <section id="row-top10" class="row-section" aria-labelledby="title-top10">
-        <div class="row-section__header">
-          <h2 id="title-top10" class="row-section__title">Top 10 Toolkit &amp; Continuous Learning</h2>
-          <span class="row-section__sub">Core Engineering Stack &amp; Verified Credentials</span>
-        </div>
-        <div class="carousel-wrapper">
-          <button type="button" class="carousel-btn carousel-btn--prev" data-target="track-top10" aria-label="Scroll Top 10 Toolkit left">&lsaquo;</button>
-          <div id="track-top10" class="carousel-track" role="region" aria-label="Top 10 Toolkit"></div>
-          <button type="button" class="carousel-btn carousel-btn--next" data-target="track-top10" aria-label="Scroll Top 10 Toolkit right">&rsaquo;</button>
-        </div>
-
-        <div class="credentials-bar">
-          <div class="credentials-box">
-            <div class="credentials-box__title">Verified Credentials &amp; Continuous Learning</div>
-            <div id="credentialsList" class="credentials-list"></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 4: WHERE I'VE WORKED -->
+      <!-- SECTION 3: WHERE I'VE WORKED -->
       <section id="row-experience" class="row-section" aria-labelledby="title-experience">
         <div class="row-section__header">
           <h2 id="title-experience" class="row-section__title">Where I&rsquo;ve Worked</h2>
@@ -1289,16 +1270,36 @@
         </div>
       </section>
 
-      <!-- SECTION 5: ENGINEERING CRAFT & FOUNDATIONS -->
+      <!-- SECTION 4: PROJECTS & PROOF -->
       <section id="row-craft" class="row-section" aria-labelledby="title-craft">
         <div class="row-section__header">
-          <h2 id="title-craft" class="row-section__title">Engineering Craft &amp; Foundations</h2>
+          <h2 id="title-craft" class="row-section__title">Projects &amp; Proof</h2>
           <span class="row-section__sub">Open-Source GitHub Suites, RAG/LLM Evaluation, Triage Discipline &amp; Academic Credentials</span>
         </div>
         <div class="carousel-wrapper">
-          <button type="button" class="carousel-btn carousel-btn--prev" data-target="track-craft" aria-label="Scroll Engineering Craft left">&lsaquo;</button>
-          <div id="track-craft" class="carousel-track" role="region" aria-label="Engineering Craft and Foundations"></div>
-          <button type="button" class="carousel-btn carousel-btn--next" data-target="track-craft" aria-label="Scroll Engineering Craft right">&rsaquo;</button>
+          <button type="button" class="carousel-btn carousel-btn--prev" data-target="track-craft" aria-label="Scroll Projects & Proof left">&lsaquo;</button>
+          <div id="track-craft" class="carousel-track" role="region" aria-label="Projects and Proof"></div>
+          <button type="button" class="carousel-btn carousel-btn--next" data-target="track-craft" aria-label="Scroll Projects & Proof right">&rsaquo;</button>
+        </div>
+      </section>
+
+      <!-- SECTION 5: TOOLS & CREDENTIALS -->
+      <section id="row-top10" class="row-section" aria-labelledby="title-top10">
+        <div class="row-section__header">
+          <h2 id="title-top10" class="row-section__title">Tools &amp; Credentials</h2>
+          <span class="row-section__sub">Top 10 Engineering Stack &amp; Verified Continuous Learning</span>
+        </div>
+        <div class="carousel-wrapper">
+          <button type="button" class="carousel-btn carousel-btn--prev" data-target="track-top10" aria-label="Scroll Tools & Credentials left">&lsaquo;</button>
+          <div id="track-top10" class="carousel-track" role="region" aria-label="Tools and Credentials"></div>
+          <button type="button" class="carousel-btn carousel-btn--next" data-target="track-top10" aria-label="Scroll Tools & Credentials right">&rsaquo;</button>
+        </div>
+
+        <div class="credentials-bar">
+          <div class="credentials-box">
+            <div class="credentials-box__title">Verified Credentials &amp; Continuous Learning</div>
+            <div id="credentialsList" class="credentials-list"></div>
+          </div>
         </div>
       </section>
 
@@ -1371,11 +1372,11 @@
 
     <div class="footer__links-grid" aria-label="Footer Links">
       <a href="#home">Home</a>
-      <a href="#row-value">What I Bring to the Table</a>
+      <a href="#row-value">What I Bring</a>
       <a href="#row-workflow">How I Work</a>
-      <a href="#row-top10">Top 10 Toolkit</a>
       <a href="#row-experience">Where I&rsquo;ve Worked</a>
-      <a href="#row-craft">Engineering Craft &amp; Foundations</a>
+      <a href="#row-craft">Projects &amp; Proof</a>
+      <a href="#row-top10">Tools &amp; Credentials</a>
       <a href="https://github.com/yuvarajkumar-qa" target="_blank" rel="noopener noreferrer">GitHub Portfolio</a>
       <a href="https://www.linkedin.com/in/yuvarajkumar-qa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </div>
@@ -1771,17 +1772,17 @@
       document.getElementById("grid-workflow").innerHTML =
         HOW_I_WORK_STEPS.map(renderWorkflowStep).join("");
 
-      document.getElementById("track-top10").innerHTML =
-        TOP_10_TOOLKIT.map(renderTop10Card).join("");
-
-      document.getElementById("credentialsList").innerHTML =
-        CREDENTIALS_LIST.map(renderCredentialPill).join("");
-
       document.getElementById("track-experience").innerHTML =
         WORK_EXPERIENCE.map((item) => renderMediaCard(item, "View Role Impact")).join("");
 
       document.getElementById("track-craft").innerHTML =
         ENGINEERING_CRAFT.map((item) => renderMediaCard(item, "View Artifact")).join("");
+
+      document.getElementById("track-top10").innerHTML =
+        TOP_10_TOOLKIT.map(renderTop10Card).join("");
+
+      document.getElementById("credentialsList").innerHTML =
+        CREDENTIALS_LIST.map(renderCredentialPill).join("");
     }
 
     /* -----------------------------------------------------------------------
